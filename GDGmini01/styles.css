@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+  max-width: 480px;
+  width: 100%;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin-bottom: 2.5rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.8rem;
+  color: white;
+}
+
+.btn {
+  background: #facc15;
+  color: #1e293b;
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(250, 204, 21, 0.4);
+}
+
+.btn:hover {
+  transform: translateY(-4px) scale(1.06);
+  background: #fde047;
+  box-shadow: 0 15px 35px rgba(250, 204, 21, 0.55);
+}
+
+.btn:active {
+  transform: translateY(-1px);
+}
+
+.result-box {
+  margin-top: 2.5rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  padding: 1.5rem;
+  border-radius: 12px;
+  min-height: 80px;
+  transition: all 0.5s ease;
+  opacity: 0;
+}
+
+.result-yes {
+  background: rgba(34, 197, 94, 0.25);
+  border: 2px solid #22c55e;
+  color: #ecfdf5;
+}
+
+.result-no {
+  background: rgba(239, 68, 68, 0.25);
+  border: 2px solid #ef4444;
+  color: #fee2e2;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+/* Floating animation on card */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-12px); }
+}
+
+.card {
+  animation: float 6s ease-in-out infinite;
+}
